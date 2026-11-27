@@ -41,8 +41,8 @@ lib/
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/duaabrar/My_FinalYear_project.git
-cd My_FinalYear_project
+git clone https://github.com/duaabrar/healsphere-app.git
+cd healsphere-app
 flutter pub get
 flutter run
 ```
